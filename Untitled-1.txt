@@ -1,0 +1,1 @@
+db.users.deleteMany({});  // Deletes all users
